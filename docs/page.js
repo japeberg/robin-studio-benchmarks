@@ -92,6 +92,50 @@ document.querySelectorAll("video[data-play]").forEach((video) => {
   document.addEventListener("fullscreenchange", () => (video.controls = document.fullscreenElement === video));
   video.addEventListener("play", show);
   video.addEventListener("pause", show);
+  video.addEventListener("emptied", show);
   show();
   seen.observe(video);
 });
+
+// Games: one player, seven choices.
+const stage = document.querySelector(".stage");
+const film = stage.querySelector("video");
+const clips = stage.querySelector(".clips");
+const pickers = [...document.querySelectorAll(".picker button")];
+
+function showFilm(game, index) {
+  const { label, file, note } = game.films[index];
+  film.poster = `media/${file}.jpg`;
+  film.src = `media/${file}.mp4`;
+  film.setAttribute("aria-label", `${game.name}: ${label}`);
+  stage.querySelector("[data-note]").textContent = note;
+  [...clips.children].forEach((b, i) => b.setAttribute("aria-pressed", i === index));
+}
+
+function playFilm() {
+  delete film.dataset.stopped;
+  if (!still) film.play().catch(() => {});
+}
+
+function showGame(index) {
+  const game = GAMES[index];
+  stage.querySelector("h3").textContent = game.name;
+  stage.querySelector("[data-about]").textContent = game.about;
+  clips.hidden = game.films.length < 2;
+  clips.replaceChildren(...game.films.map(({ label }, i) => {
+    const button = document.createElement("button");
+    button.textContent = label;
+    button.addEventListener("click", () => { showFilm(game, i); playFilm(); });
+    return button;
+  }));
+  pickers.forEach((b, i) => b.setAttribute("aria-pressed", i === index));
+  showFilm(game, 0);
+}
+
+pickers.forEach((button, i) => button.addEventListener("click", () => {
+  showGame(i);
+  playFilm();
+  // On phones the player sits above the list, so bring it back into view.
+  if (matchMedia("(max-width: 820px)").matches) stage.scrollIntoView({ behavior: still ? "auto" : "smooth" });
+}));
+showGame(0);
