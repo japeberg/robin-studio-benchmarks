@@ -43,6 +43,22 @@ What we'd tell another small team:
 - Import FBX files into a clean asset. Replacing one in place kept old animation keys.
 - Save a checkpoint before scripted edits. One of the two Blender MCP servers we tried left a failed edit half done.
 
+## Game prototypes
+
+All made in Unreal Engine 5.9. The films are scripted playthroughs. There are no downloads yet.
+
+| Prototype | What happens | Films |
+|---|---|---|
+| Nestbell Farm | Wash, feed and carry six residents, then get them to bed | [petting](docs/media/farm-petting.mp4), [bedtime](docs/media/farm-bedtime.mp4), [hatchling](docs/media/farm-hatchling.mp4), [touch version](docs/media/farm-touch.mp4), [first build](docs/media/nestbell-farm.mp4) |
+| Derelict Corridor | Walk among six small wanderers, feed them or nudge them aside | [walk](docs/media/corridor-walk.mp4), [feed](docs/media/corridor-feed.mp4), [nudge](docs/media/corridor-push.mp4) |
+| Midnight Biscuit Raid | Reach the biscuit tin without waking anyone | [watch](docs/media/biscuit-raid.mp4) |
+| Cookie Collision | Set off a soft tackle with ragdoll physics | [watch](docs/media/cookie-collision.mp4) |
+| Snack Room | Put down treats and watch two characters decide what to do | [watch](docs/media/snack-room.mp4) |
+| Pet Nono | Stroke her hair and she leans in | [watch](docs/media/nono-touch.mp4) |
+| Nono Pocket | The kitchen toys in an Android layout | [watch](docs/media/nono-pocket.mp4) |
+
+The touch version of the farm and Nono Pocket are shown in desktop previews. Neither has been tested on a phone.
+
 ## What's in here
 
 | Path | Contents |
@@ -56,6 +72,6 @@ The `coop.py` files are model output, unedited. Read them before running them. W
 
 ## Credits
 
-Unofficial fan work. Miyabi and Phoebe are inspired by existing game characters, which belong to their respective owners. This project is not affiliated with or endorsed by them, or by Blender, Epic Games, OpenAI or Anthropic.
+Unofficial fan work. Miyabi and Phoebe are inspired by existing game characters, which belong to their respective owners. The Derelict Corridor building is a Quixel Megascans sample scene. This project is not affiliated with or endorsed by them, or by Blender, Epic Games, OpenAI or Anthropic.
 
 The page uses [Unbounded](https://fontsource.org/fonts/unbounded) and [Instrument Sans](https://fontsource.org/fonts/instrument-sans), both under the SIL Open Font License. No licence has been set for the rest of the repo.
