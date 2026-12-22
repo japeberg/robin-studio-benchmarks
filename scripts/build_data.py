@@ -1,9 +1,14 @@
 """Turn the raw coop receipts in data/coops into docs/data.js, and check every total.
 
+Also stamps the page's CSS and JS links with a content hash. Run it after editing either,
+so browsers never combine a new page with old cached styling.
+
     python3 scripts/build_data.py
 """
+import hashlib
 import json
 import pathlib
+import re
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 GROUPS = {
@@ -41,3 +46,13 @@ for name, models in LOCKED.items():
             }
 (ROOT / "docs/data.js").write_text("window.COOPS = " + json.dumps(out, separators=(",", ":")) + ";\n")
 print("12 builds, all totals match the locked scorecards")
+
+page = ROOT / "docs/index.html"
+
+
+def stamp(match):
+    digest = hashlib.sha256((ROOT / "docs" / match[1]).read_bytes()).hexdigest()[:10]
+    return f'"{match[1]}?v={digest}"'
+
+
+page.write_text(re.sub(r'"((?:style|data|page)\.(?:css|js))(?:\?v=\w+)?"', stamp, page.read_text()))

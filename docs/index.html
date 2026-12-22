@@ -12,7 +12,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path fill='%23e8432e' d='M7 13a4 4 0 0 1 6-5 4 4 0 0 1 7 0 4 4 0 0 1 6 5z'/><circle cx='16' cy='20' r='10' fill='%23ffc93c'/><circle cx='20' cy='18' r='2' fill='%23153b33'/></svg>">
 <link rel="preload" href="fonts/unbounded.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=8fe66c7525">
 </head>
 <body>
 <a class="skip" href="#coops">Skip to the results</a>
@@ -140,22 +140,48 @@
 <section class="games" id="games">
   <div class="intro">
     <h2>Seven little games</h2>
-    <p>Prototypes we built in Unreal Engine 5.9. Pick one to see a scripted playthrough.</p>
+    <p>Prototypes we built in Unreal Engine 5.9. The films are scripted playthroughs. Hover or tap to play one.</p>
   </div>
-  <div class="arcade">
-    <ul class="picker" aria-label="Games">
-      <li><button aria-pressed="true"><img loading="lazy" src="media/farm-petting-thumb.jpg" width="96" height="64" alt=""><span><b>Nestbell Farm</b>Care for six stubborn residents</span></button></li>
-      <li><button aria-pressed="false"><img loading="lazy" src="media/corridor-feed-thumb.jpg" width="96" height="64" alt=""><span><b>Derelict Corridor</b>Meet six chibis in a ruin</span></button></li>
-      <li><button aria-pressed="false"><img loading="lazy" src="media/biscuit-raid-thumb.jpg" width="96" height="64" alt=""><span><b>Midnight Biscuit Raid</b>Steal a biscuit, wake nobody</span></button></li>
-      <li><button aria-pressed="false"><img loading="lazy" src="media/cookie-collision-thumb.jpg" width="96" height="64" alt=""><span><b>Cookie Collision</b>One cookie, two dolls</span></button></li>
-      <li><button aria-pressed="false"><img loading="lazy" src="media/snack-room-thumb.jpg" width="96" height="64" alt=""><span><b>Snack Room</b>Put down a treat and watch</span></button></li>
-      <li><button aria-pressed="false"><img loading="lazy" src="media/nono-touch-thumb.jpg" width="96" height="64" alt=""><span><b>Pet Nono</b>Stroke her hair</span></button></li>
-      <li><button aria-pressed="false"><img loading="lazy" src="media/nono-pocket-thumb.jpg" width="96" height="64" alt=""><span><b>Nono Pocket</b>The kitchen toys on Android</span></button></li>
-    </ul>
-    <article class="stage">
-      <video data-play muted loop playsinline controls preload="none" poster="media/farm-petting.jpg" src="media/farm-petting.mp4" aria-label="Nestbell Farm: Petting"></video>
-      <div class="clips" role="group" aria-label="Films of this game"></div>
-      <div aria-live="polite"><h3>Nestbell Farm</h3><p data-about>Wash, feed and carry six residents, then get them all to bed. They remember how you treat them. It went from first playable build to touch version in 21 hours.</p><p class="small" data-note></p></div>
+  <article class="game lead">
+    <video data-hover muted loop playsinline controls preload="none" poster="media/farm-petting.jpg" src="media/farm-petting.mp4" aria-label="Nestbell Farm"></video>
+    <div>
+      <h3>Nestbell Farm</h3>
+      <p>Wash, feed and carry six residents, then get them all to bed. They remember how you treat them. It went from first playable build to touch version in 21 hours.</p>
+      <p>The touch version is a desktop preview of the Android build, not tested on a phone yet.</p>
+      <div class="views" role="group" aria-label="Films of Nestbell Farm"><button data-film="farm-petting" aria-pressed="true">Petting</button><button data-film="farm-bedtime" aria-pressed="false">Bedtime</button><button data-film="farm-hatchling" aria-pressed="false">Hatchling</button><button data-film="farm-touch" aria-pressed="false">Touch version</button><button data-film="nestbell-farm" aria-pressed="false">First build</button></div>
+    </div>
+  </article>
+  <div class="shelf">
+    <article class="game">
+      <video data-hover muted loop playsinline controls preload="none" poster="media/corridor-walk.jpg" src="media/corridor-walk.mp4" aria-label="Derelict Corridor"></video>
+      <h3>Derelict Corridor</h3>
+      <p>Walk through a ruined building while six chibis waddle around you. Offer a snack, or gently nudge someone aside. The building is a Quixel Megascans sample scene.</p>
+      <div class="views" role="group" aria-label="Films of Derelict Corridor"><button data-film="corridor-walk" aria-pressed="true">Walk</button><button data-film="corridor-feed" aria-pressed="false">Feed</button><button data-film="corridor-push" aria-pressed="false">Nudge</button></div>
+    </article>
+    <article class="game">
+      <video data-hover muted loop playsinline controls preload="none" poster="media/biscuit-raid.jpg" src="media/biscuit-raid.mp4" aria-label="Midnight Biscuit Raid"></video>
+      <h3>Midnight Biscuit Raid</h3>
+      <p>Sneak Phoebe across the kitchen and reach the red tin without making too much noise. There are two endings.</p>
+    </article>
+    <article class="game">
+      <video data-hover muted loop playsinline controls preload="none" poster="media/cookie-collision.jpg" src="media/cookie-collision.mp4" aria-label="Cookie Collision"></video>
+      <h3>Cookie Collision</h3>
+      <p>Phoebe spots a cookie, runs at it and flattens Nono. The tumbling uses ragdoll physics.</p>
+    </article>
+    <article class="game">
+      <video data-hover muted loop playsinline controls preload="none" poster="media/snack-room.jpg" src="media/snack-room.mp4" aria-label="Snack Room"></video>
+      <h3>Snack Room</h3>
+      <p>Place snacks and pet either doll. They decide for themselves whether to eat, trip or nap.</p>
+    </article>
+    <article class="game">
+      <video data-hover muted loop playsinline controls preload="none" poster="media/nono-touch.jpg" src="media/nono-touch.mp4" aria-label="Pet Nono"></video>
+      <h3>Pet Nono</h3>
+      <p>Stroke her hair and she leans in, half asleep. The ring marks the pointer.</p>
+    </article>
+    <article class="game">
+      <video data-hover muted loop playsinline controls preload="none" poster="media/nono-pocket.jpg" src="media/nono-pocket.mp4" aria-label="Nono Pocket"></video>
+      <h3>Nono Pocket</h3>
+      <p>Both dolls, the cookie and the snack room in one phone app. Shown in a desktop preview, not tested on a phone yet.</p>
     </article>
   </div>
 </section>
@@ -165,8 +191,7 @@
   <div><h2>Check our work</h2><p>The games aren't available to download yet. The repo has the raw score files, both models' Blender scripts for all 12 coops and notes on how each test ran, including where our own scorer was unfair.</p><a class="button" href="https://github.com/japeberg/robin-studio-benchmarks">Open the repo</a></div>
   <p class="legal">Unofficial fan work. Miyabi and Phoebe are inspired by existing game characters, which belong to their respective owners. The Derelict Corridor scene is by Quixel. This project is not affiliated with or endorsed by them, or by Blender, Epic Games, OpenAI or Anthropic.</p>
 </footer>
-<script src="data.js"></script>
-<script src="games.js"></script>
-<script src="page.js"></script>
+<script src="data.js?v=21369e54dd"></script>
+<script src="page.js?v=1232e9ea82"></script>
 </body>
 </html>
