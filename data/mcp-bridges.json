@@ -1,0 +1,3 @@
+{"setup":"One scripted sample per arm, same seed scene, Blender 5.3.1. A bridge test, not an agent ranking.",
+"Blender Lab MCP 1.0.3":{"tools":26,"calls":27,"call_seconds":3.60629,"tool_list_bytes":18957,"rolled_back_failed_edit":false},
+"Rust Blender MCP 0.6.0":{"tools":21,"calls":26,"call_seconds":3.22843,"tool_list_bytes":78395,"rolled_back_failed_edit":true}}

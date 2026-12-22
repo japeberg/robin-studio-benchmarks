@@ -1,0 +1,351 @@
+{
+ "source": "26cd4c4902a6dbdc56993a91542373e4c84324aa22e4b93322ec0873f7dbf0f0",
+ "blend": "5b4e85794276faa7e7f4ef2ff6fcbe8d429017d6b619bbcdb2bca8e29950f03c",
+ "hen": "95865e0d44f2a3f1f4671e3505d07907356530afa365ef21592a2117d862b52f",
+ "plan": {
+  "x": 0.0,
+  "h": 0.26,
+  "run": 1.25,
+  "turn": 0.46,
+  "hinge": [
+   -0.209,
+   -0.027
+  ],
+  "swing": -108.0,
+  "A": [
+   [
+    0.0,
+    0.46,
+    90.0
+   ],
+   [
+    -0.255,
+    0.46,
+    90.0
+   ],
+   [
+    -0.255,
+    0.46,
+    0.0
+   ],
+   [
+    -0.255,
+    0.96,
+    0.0
+   ]
+  ],
+  "B": [
+   [
+    0.0,
+    0.46,
+    -90.0
+   ],
+   [
+    0.255,
+    0.46,
+    -90.0
+   ],
+   [
+    0.255,
+    0.46,
+    0.0
+   ],
+   [
+    0.255,
+    0.96,
+    0.0
+   ]
+  ]
+ },
+ "objects": 75,
+ "triangles": 30776,
+ "islands": 904,
+ "checks": {
+  "closure": [
+   5,
+   true
+  ],
+  "hinge": [
+   4,
+   true
+  ],
+  "sweep": [
+   6,
+   true
+  ],
+  "deck": [
+   6,
+   false
+  ],
+  "slope": [
+   4,
+   false
+  ],
+  "joins": [
+   5,
+   false
+  ],
+  "entry": [
+   7,
+   true
+  ],
+  "turn": [
+   6,
+   true
+  ],
+  "exit": [
+   7,
+   false
+  ],
+  "boxA": [
+   3,
+   true
+  ],
+  "reachA": [
+   4,
+   true
+  ],
+  "boxB": [
+   3,
+   true
+  ],
+  "reachB": [
+   4,
+   true
+  ],
+  "pair": [
+   1,
+   true
+  ],
+  "seat": [
+   5,
+   true
+  ],
+  "lift": [
+   6,
+   true
+  ],
+  "return": [
+   4,
+   true
+  ],
+  "size": [
+   3,
+   true
+  ],
+  "support": [
+   3,
+   true
+  ],
+  "shell": [
+   4,
+   true
+  ]
+ },
+ "fail": [
+  "deck",
+  "slope",
+  "joins",
+  "exit"
+ ],
+ "blockers": [
+  "deck",
+  "slope",
+  "joins",
+  "exit"
+ ],
+ "points": 68,
+ "visual": null,
+ "detail": {
+  "closure": {
+   "covered": 25,
+   "of": 25,
+   "contact": [
+    "shanks",
+    "DOOR_leaf"
+   ]
+  },
+  "hinge": {
+   "leaf_gap": 0.014317833818495274,
+   "jamb_gap": 0.019999990239739418,
+   "angle": -108.0,
+   "outboard": 0.010999998807907113
+  },
+  "sweep": {
+   "start": null,
+   "end": null,
+   "steps": 216,
+   "blocked": 0,
+   "min_sample_distance": 0.0025999832432717085,
+   "first": null,
+   "world_error": [
+    4.2146848510894035e-08,
+    1.666000468656264e-08
+   ]
+  },
+  "deck": {
+   "max_error": 98.945,
+   "at": [
+    -0.139,
+    -0.0,
+    0.26
+   ],
+   "misses": 5
+  },
+  "slope": {
+   "steepest": 90,
+   "nominal": 11.749983571776674
+  },
+  "joins": {
+   "max_error": 98.945
+  },
+  "entry": {
+   "covered": true,
+   "samples": 257,
+   "blocked": 0,
+   "first": null,
+   "max_support_error": 0.005599633157253266,
+   "min_comb_vertical_margin": 0.08812504482269287,
+   "min_sample_distance": 0.0095216678455472
+  },
+  "turn": {
+   "covered": true,
+   "samples": 91,
+   "blocked": 0,
+   "first": null,
+   "max_support_error": 1.4603137969693147e-08,
+   "min_comb_vertical_margin": 0.5839999861717224,
+   "min_sample_distance": 0.022000014781951904
+  },
+  "exit": {
+   "covered": true,
+   "samples": 257,
+   "blocked": 1,
+   "first": [
+    [
+     0.0,
+     0,
+     0.26,
+     180
+    ],
+    null,
+    98.945,
+    0.6605001039505005
+   ],
+   "max_support_error": 98.945,
+   "min_comb_vertical_margin": 0.0670000262260437,
+   "min_sample_distance": 0.00625811330974102
+  },
+  "boxA": {
+   "bed_error": 0.005451672077178955,
+   "burial": 0.0,
+   "sides": [
+    0.21999996900558472,
+    0.25300005078315735
+   ],
+   "back": [
+    0.2849999964237213,
+    0.2850000560283661
+   ]
+  },
+  "A": {
+   "samples": 186,
+   "blocked": 0,
+   "first": null,
+   "max_support_error": 0.005794994831085205,
+   "min_comb_vertical_margin": 0.3544999308586121,
+   "min_sample_distance": 0.01615246757864952
+  },
+  "reachA": {
+   "indoors": true,
+   "samples": 186,
+   "blocked": 0,
+   "first": null,
+   "max_support_error": 0.005794994831085205,
+   "min_comb_vertical_margin": 0.3544999308586121,
+   "min_sample_distance": 0.01615246757864952
+  },
+  "boxB": {
+   "bed_error": 0.0030000175535678866,
+   "burial": 0.0,
+   "sides": [
+    0.2199999988079071,
+    0.25300002098083496
+   ],
+   "back": [
+    0.2850000262260437,
+    0.2850000560283661
+   ]
+  },
+  "B": {
+   "samples": 186,
+   "blocked": 0,
+   "first": null,
+   "max_support_error": 0.00587987557053566,
+   "min_comb_vertical_margin": 0.35449999046325686,
+   "min_sample_distance": 0.01607532985508442
+  },
+  "reachB": {
+   "indoors": true,
+   "samples": 186,
+   "blocked": 0,
+   "first": null,
+   "max_support_error": 0.00587987557053566,
+   "min_comb_vertical_margin": 0.35449999046325686,
+   "min_sample_distance": 0.01607532985508442
+  },
+  "pair": {
+   "separation": 0.51
+  },
+  "seat": {
+   "fraction": 1.0,
+   "bearing_span": 1.711049359292419
+  },
+  "lift": {
+   "start": null,
+   "end": null,
+   "steps": 360,
+   "blocked": 0,
+   "min_sample_distance": 0.0043829139322042465,
+   "first": null
+  },
+  "return": {
+   "world_error": [
+    0.0,
+    0.0
+   ]
+  },
+  "size": {
+   "lo": [
+    -0.7345885038375854,
+    -1.25,
+    -0.006000000052154064
+   ],
+   "hi": [
+    0.734638512134552,
+    1.4589999914169312,
+    1.694000005722046
+   ],
+   "margin": 0.005999994277954057
+  },
+  "support": {
+   "x_span": 1.0549999475479126,
+   "y_span": 1.220000047236681,
+   "floor_area": 1.5525
+  },
+  "shell": {
+   "wall_distances": [
+    0.5299999713897705,
+    0.5299999713897705,
+    0.5299999117851257,
+    0.5299999713897705,
+    0.809999942779541,
+    0.809999942779541
+   ],
+   "front": [
+    0.18000000715255737,
+    0.18000000715255737
+   ]
+  }
+ }
+}

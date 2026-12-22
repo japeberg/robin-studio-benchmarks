@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Robin Studio Benchmarks: AI in Blender and Unreal</title>
+<meta name="description" content="Two AI models built chicken coops in Blender. Then we sent in a hen. Scores, films and failures from our Blender and Unreal Engine pipeline.">
+<meta property="og:title" content="Two AIs built a chicken coop. Then we sent in the hen.">
+<meta property="og:description" content="Scores, films and failures from our Blender and Unreal Engine pipeline.">
+<meta property="og:image" content="https://japeberg.github.io/robin-studio-benchmarks/media/coops-r2c-coops.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path fill='%23e8432e' d='M7 13a4 4 0 0 1 6-5 4 4 0 0 1 7 0 4 4 0 0 1 6 5z'/><circle cx='16' cy='20' r='10' fill='%23ffc93c'/><circle cx='20' cy='18' r='2' fill='%23153b33'/></svg>">
+<link rel="preload" href="fonts/unbounded.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#coops">Skip to the results</a>
+
+<header class="hero">
+  <nav aria-label="Sections">
+    <a class="brand" href="#top">Robin Studio</a>
+    <div><a href="#coops">Coops</a><a href="#cookie">Cookie</a><a href="#cast">Cast</a><a href="#unreal">Unreal</a><a href="#games">Games</a><a href="https://github.com/japeberg/robin-studio-benchmarks">GitHub</a></div>
+  </nav>
+  <div class="hero-copy" id="top">
+    <h1><span>Two AIs built a chicken coop.</span> <span>Then we sent in the hen.</span></h1>
+    <p>We make small games about small creatures. Before we let an AI model near them, we test it on real Blender and Unreal work. These are the scores, the films and the failures.</p>
+  </div>
+  <figure class="hero-film">
+    <video data-play muted loop playsinline controls preload="metadata" poster="media/coops-r2c.jpg" src="media/coops-r2c.mp4" aria-label="A hen walks up the ramp, turns round and visits both nests in the two finished coops"></video>
+    <figcaption>Marigold inspects both finished coops from round three. The roof is hidden here so you can see in; it stayed on for the scoring.</figcaption>
+  </figure>
+</header>
+
+<main>
+<section class="coops" id="coops">
+  <div class="intro">
+    <h2>One ramp, one door, one very exact hen</h2>
+    <p>Each model had to write a coop that works: a door that swings, a ramp a hen can climb, two nests she can turn round in and a roof that lifts off. A script moved the hen and measured every step. Each model got one revision.</p>
+  </div>
+
+  <div class="controls">
+    <div class="seg" role="group" aria-label="Round" data-key="round">
+      <button value="r2">Round 1<small>script only</small></button>
+      <button value="r2b">Round 2<small>live Blender</small></button>
+      <button value="r2c" aria-pressed="true">Round 3<small>tuned prompts</small></button>
+    </div>
+    <div class="seg" role="group" aria-label="Build" data-key="build">
+      <button value="first">First try</button>
+      <button value="final" aria-pressed="true">After one fix</button>
+    </div>
+  </div>
+
+  <div class="duel" aria-live="polite">
+    <article class="astra"><header><h3>GPT-6.3 Astra</h3><p class="score"><b data-total="astra">98</b><span>/100</span></p></header><img data-view="astra" width="900" height="900" alt=""></article>
+    <article class="opus"><header><h3>Claude Opus 5.6</h3><p class="score"><b data-total="opus">97</b><span>/100</span></p></header><img data-view="opus" width="900" height="900" alt=""></article>
+  </div>
+  <div class="views" role="group" aria-label="Camera" data-key="view">
+    <button value="front">Front</button><button value="open" aria-pressed="true">Door open</button><button value="side">Side</button><button value="rear">Rear</button><button value="interior">Inside</button><button value="roof-off">Roof off</button><button value="nestA">Nest A</button><button value="nestB">Nest B</button><button value="under">Underneath</button>
+  </div>
+
+  <div class="verdict">
+    <p id="verdict"></p>
+    <table id="parts"><caption>Points by test</caption><thead><tr><th scope="col">Test</th><th scope="col">Astra</th><th scope="col">Opus</th></tr></thead><tbody></tbody></table>
+  </div>
+  <p class="note">One pair of runs per round, so this is not a general model ranking. The looks score came from anonymous reviewers running Astra, the same model family as one contestant.</p>
+</section>
+
+<section class="cookie" id="cookie">
+  <div class="intro">
+    <h2>The fix that broke the cookie</h2>
+    <p>We gave both models a sabotaged scene. Nono floated above her stool and her hands missed the biscuit. Both models found all six faults and passed every measurement on the first edit.</p>
+    <p>Then each could revise. Astra left its scene alone. Opus moved each hand 1.2&nbsp;cm inward, pushing the cookie's rim 1.26&nbsp;cm into the mittens. The limit was 1&nbsp;cm. It still looks right, and it cost 20 points.</p>
+    <dl><div><dt>Astra</dt><dd>97</dd></div><div><dt>Opus</dt><dd>77</dd></div></dl>
+  </div>
+  <a class="plate" href="media/cookie-contact.jpg"><img loading="lazy" src="media/cookie-contact.jpg" alt="Broken input, Astra and Opus results compared in three matching close-ups"></a>
+</section>
+
+<section class="cast" id="cast">
+  <div class="intro">
+    <h2>Pout, cheer, snack</h2>
+    <p>Same reference, same request: build the character and show her pouting, happy and hungry with her whole body. Astra built Miyabi. Opus declined to recreate her and invented a squirrel in a raincoat called Tansy.</p>
+  </div>
+  <div class="films">
+    <figure><video data-play muted loop playsinline controls preload="none" poster="media/miyabi-astra.jpg" src="media/miyabi-astra.mp4" aria-label="Miyabi pouts, jumps and reaches for a rice ball"></video><figcaption><b>Miyabi, by Astra.</b> 11 seconds, with a fibre renderer it wrote itself. The rice ball never quite meets her mouth.</figcaption></figure>
+    <figure><video data-play muted loop playsinline controls preload="none" poster="media/tansy-opus.jpg" src="media/tansy-opus.mp4" aria-label="Tansy the squirrel huffs, spins and begs for food"></video><figcaption><b>Tansy, by Opus.</b> 19 seconds, with 65 bones and a proper airborne spin. One paw vanishes behind her head.</figcaption></figure>
+  </div>
+  <div class="intro second">
+    <h2>One doll, two animators</h2>
+    <p>Next we split the job. Astra modelled and rigged Nono, and animated a first take. Then Opus got that same doll to animate. We liked the Opus take best: the wobbly one-foot balances, the sleepy pauses, the way she holds her bun.</p>
+  </div>
+  <div class="films">
+    <figure><video data-play muted loop playsinline controls preload="none" poster="media/nono-opus-take3.jpg" src="media/nono-opus-take3.mp4" aria-label="Nono animated by Opus"></video><figcaption><b>Opus animates.</b> Take three, 20 seconds, on Astra's original rig. Our favourite.</figcaption></figure>
+    <figure><video data-play muted loop playsinline controls preload="none" poster="media/nono-astra-r2.jpg" src="media/nono-astra-r2.mp4" aria-label="Nono animated by Astra"></video><figcaption><b>Astra animates.</b> Its own 10-second revision, with the doll and rig revised too.</figcaption></figure>
+  </div>
+</section>
+
+<section class="unreal" id="unreal">
+  <div class="intro">
+    <h2>Getting the fluff into Unreal</h2>
+    <p>Blender can spend minutes on one soft frame. A game gets a few milliseconds. We moved Miyabi into Unreal Engine 5.9 and tried four ways to keep her looking like a plush toy.</p>
+  </div>
+  <figure class="wide"><video data-play muted loop playsinline controls preload="none" poster="media/unreal-looks.jpg" src="media/unreal-looks.mp4" aria-label="Five versions of Miyabi performing the same animation side by side"></video><figcaption>A is the offline film. B to E run in Unreal with the same rig, light and animation.</figcaption></figure>
+  <div class="cost">
+    <div>
+      <h3>What the fluff costs</h3>
+      <p>Milliseconds of GPU time per frame on an RTX 5070 Ti, with one doll and with three. The empty scene takes 0.94.</p>
+      <p>Brushed minky came closest to the offline fabric for almost no extra cost, but it added banding along the jaw. A later pass cleared that up. None of the four fully matches the original softness.</p>
+    </div>
+    <table class="ms"><thead><tr><th scope="col">Look</th><th scope="col">One doll</th><th scope="col">Three dolls</th></tr></thead><tbody>
+      <tr><th scope="row"><i>B</i> Substrate fuzz</th><td style="--v:1.20">1.20</td><td style="--v:1.55">1.55</td></tr>
+      <tr><th scope="row"><i>C</i> Brushed minky</th><td style="--v:1.23">1.23</td><td style="--v:1.60">1.60</td></tr>
+      <tr><th scope="row"><i>D</i> Shell fur</th><td style="--v:1.66">1.66</td><td style="--v:2.94">2.94</td></tr>
+      <tr><th scope="row"><i>E</i> Groom strands</th><td style="--v:1.74">1.74</td><td style="--v:2.15">2.15</td></tr>
+    </tbody></table>
+  </div>
+  <figure class="wide plateview"><a href="media/unreal-light-pout.jpg"><img loading="lazy" src="media/unreal-light-pout.jpg" alt="Offline reference, first Unreal version and relit Unreal version of the same pout"></a><figcaption>The lighting pass: offline reference, first Unreal version, relit Unreal version. Most of the gain came from light and brushed fabric, not from strands.</figcaption></figure>
+
+  <div class="steps">
+    <figure><video data-play muted loop playsinline controls preload="none" poster="media/greeting-blender.jpg" src="media/greeting-blender.mp4" aria-label="Nono's greeting in Blender"></video><figcaption><b>17 December, Blender.</b> Nono's first hello.</figcaption></figure>
+    <figure><video data-play muted loop playsinline controls preload="none" poster="media/greeting-unreal.jpg" src="media/greeting-unreal.mp4" aria-label="Nono's greeting in Unreal"></video><figcaption><b>Same day, Unreal.</b> The animation survived the trip. The fluff didn't.</figcaption></figure>
+    <figure><video data-play muted loop playsinline controls preload="none" poster="media/animation-compare.jpg" src="media/animation-compare.mp4" aria-label="Procedural, skeletal and hybrid animation compared"></video><figcaption><b>19 December, packaged Windows build.</b> Procedural, skeletal and hybrid motion. We kept the hybrid as the base for later work.</figcaption></figure>
+  </div>
+
+  <div class="bridge">
+    <div>
+      <h3>Which cable into Blender?</h3>
+      <p>We ran the same scripted coop repair through two Blender MCP servers, then broke an edit halfway on purpose. Both exported byte-identical models. Only one put the door back by itself.</p>
+      <p>We kept Blender Lab as the default. Rust is worth trying when edits must be all or nothing. This was one run each.</p>
+    </div>
+    <table><thead><tr><th scope="col"></th><th scope="col">Blender Lab 1.0.3</th><th scope="col">Rust MCP 0.6.0</th></tr></thead><tbody>
+      <tr><th scope="row">Undid the failed edit</th><td>No</td><td>Yes</td></tr>
+      <tr><th scope="row">Time in calls</th><td>3.61 s</td><td>3.23 s</td></tr>
+      <tr><th scope="row">Calls needed</th><td>27</td><td>26</td></tr>
+      <tr><th scope="row">Tool list size</th><td>19 KB</td><td>78 KB</td></tr>
+    </tbody></table>
+  </div>
+</section>
+
+<section class="games" id="games">
+  <div class="intro">
+    <h2>And then you can play it</h2>
+    <p>The point of all this is games. Both of these came out of the pipeline as working Windows builds. The films are scripted playthroughs of those builds.</p>
+  </div>
+  <div class="films">
+    <figure><video data-play muted loop playsinline controls preload="none" poster="media/biscuit-raid.jpg" src="media/biscuit-raid.mp4" aria-label="Midnight Biscuit Raid gameplay"></video><figcaption><b>Phoebe's Midnight Biscuit Raid.</b> Reach the red tin without waking anyone. Our review caught a flickering drawer: 314 bad samples before the fix, none after.</figcaption></figure>
+    <figure><video data-play muted loop playsinline controls preload="none" poster="media/nestbell-farm.jpg" src="media/nestbell-farm.mp4" aria-label="Nestbell Farm gameplay"></video><figcaption><b>Nestbell Farm.</b> Herd everyone home before night. This is the first playable version.</figcaption></figure>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div><h2>Check our work</h2><p>The repo has the raw score files, both models' Blender scripts for all 12 coops and notes on how each test ran, including where our own scorer was unfair.</p><a class="button" href="https://github.com/japeberg/robin-studio-benchmarks">Open the repo</a></div>
+  <p class="legal">Unofficial fan work. Miyabi and Phoebe are inspired by existing game characters, which belong to their respective owners. This project is not affiliated with or endorsed by them, or by Blender, Epic Games, OpenAI or Anthropic.</p>
+</footer>
+<script src="data.js"></script>
+<script src="page.js"></script>
+</body>
+</html>
