@@ -74,4 +74,6 @@ The `coop.py` files are model output, unedited. Read them before running them. W
 
 Unofficial fan work. Miyabi and Phoebe are inspired by existing game characters, which belong to their respective owners. The Derelict Corridor building is a Quixel Megascans sample scene. This project is not affiliated with or endorsed by them, or by Blender, Epic Games, OpenAI or Anthropic.
 
-The page uses [Unbounded](https://fontsource.org/fonts/unbounded) and [Instrument Sans](https://fontsource.org/fonts/instrument-sans), both under the SIL Open Font License. No licence has been set for the rest of the repo.
+The cover puts [Astra’s revised round 3 coop](docs/views/r2c-astra-final-open.jpg) in an illustrated meadow. The interactive viewer shows the original renders. The page links to the revision of the evidence it uses, so later changes to the repository won’t change those sources.
+
+The page uses [Fraunces](https://fontsource.org/fonts/fraunces), [Instrument Sans](https://fontsource.org/fonts/instrument-sans) and [Caveat](https://fontsource.org/fonts/caveat). These fonts and the previous design’s [Unbounded](https://fontsource.org/fonts/unbounded) are under the SIL Open Font License. See the [font notices](docs/fonts/). No licence has been set for the rest of the repo.
